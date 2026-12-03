@@ -8,12 +8,12 @@ https://github.com/NSP-Kodaka/reskilling-practice.git
 
 【Git更新手順】
 ①Visual Studio Codeで以下コマンドを実行する。
-　git checkout -b 任意の名称
+　git checkout -b 任意のブランチ名
 
-※Switched to a new branch 'add-greeting'
+※Switched to a new branch '任意のブランチ名'
 　と表示されればOK。
-　fatal: a branch named '任意の名称' already exists
-　と出た場合は、既に同じ名称でチェックアウトされているので名称を変更する。
+　fatal: a branch named '任意のブランチ名' already exists
+　と出た場合は、既に同じ名称でチェックアウトされているので、-bを除くか、名称を変更する。
 
 ②更新をかける。
 
