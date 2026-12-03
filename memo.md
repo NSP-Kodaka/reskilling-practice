@@ -19,8 +19,8 @@ https://github.com/NSP-Kodaka/reskilling-practice.git
 
 ③VS Codeで以下コマンドをそれぞれ1行ずつ実行する。
 　git add .
-　git commit -m "更新内容を記載"
-　git push -u origin ①で指定した任意の名称
+　git commit -m "ここに更新内容を記載"
+　git push -u origin ①で指定した任意のブランチ名
 
 ④remote に表示されているURLにブラウザでアクセスし、「Create pull request」をクリックする。
 
