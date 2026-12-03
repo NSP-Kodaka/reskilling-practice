@@ -1,38 +1,9 @@
-【GitHubアカウント】
-メール：会社メール
-Pass：PCと同じ
+エディタ組み込み
 
-https://github.com/NSP-Kodaka/reskilling-practice.git
+文字列の変数 41行目
+数を作っているところ 56行目
+リストの変数 51行目
 
-
-
-【Git更新手順】
-①Visual Studio Codeで以下コマンドを実行する。
-　git checkout -b 任意の名称
-
-※Switched to a new branch 'add-greeting'
-　と表示されればOK。
-　fatal: a branch named '任意の名称' already exists
-　と出た場合は、既に同じ名称でチェックアウトされているので名称を変更する。
-
-②更新をかける。
-
-③VS Codeで以下コマンドをそれぞれ1行ずつ実行する。
-　git add .
-　git commit -m "更新内容を記載"
-　git push -u origin add-greeting
-
-
-【注意事項】
-①変更内容をpushしないとローカルに情報が残ったままで本番環境に適用されない。変更を適用する場合は、必ずpushuすること。
-
-②PCが壊れたらpushしてない分は全て消えるので、定期的に、最長でも1日の終わりにはpushすること。
-
-③リモート先の情報は誰でも閲覧可能なため、APIキーや認証情報、.envファイル等は絶対にpushしないこと。
-
-④pushしたくないファイルは.gitignoreに記述する。フォルダパス/ファイル名いずれも可。ワイルドカード使用可能。
-
-
-
-
-
+関数1 名前:load_schedule 受け取るもの:ファイル名 返すもの:予定のリスト 役割:JSONファイルを読み込む。なければエラー。
+関数2 名前:filter_by_date 受け取るもの:予定のリストと日付 返すもの:その日の予定を時刻順に並べたリスト 役割:日付でフィルタする。
+関数3 名前:format_event 受け取るもの:予定1件(辞書) 返すもの:「<開始時間>-<終了時間> <イベント名>@<場所>」の文字列 役割:1件を1行の文字列にする
